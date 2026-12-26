@@ -1,6 +1,7 @@
 Flask
 Flask-SQLAlchemy
 gunicorn
+psycopg[binary]
 psycopg2-binary
 requests
 itsdangerous
